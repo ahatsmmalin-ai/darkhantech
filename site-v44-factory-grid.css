@@ -1,8 +1,0 @@
-/* V44: three manufacturers with verified equipment videos */
-@media (min-width:1100px){.dh39-factory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:801px){.dh39-factory-card{grid-template-columns:47% 53%;min-height:295px}}
-@media (min-width:1100px){.dh39-factory-card{min-height:308px}}
-@media (max-width:800px){.dh39-factory-grid{grid-template-columns:1fr}}
-@media (max-width:540px){.dh39-factory-card{grid-template-columns:1fr}}
-.dh39-factory-copy h3{font-size:clamp(22px,2vw,29px);overflow-wrap:anywhere}
-.dh39-factory-image img{object-fit:cover}
