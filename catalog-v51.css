@@ -1,0 +1,42 @@
+
+/* DARKHANTECH V51 catalog refinements */
+.dcat-hero-v51{
+  position:relative;
+  overflow:hidden;
+  padding:44px 0 28px;
+  background:
+    linear-gradient(115deg, rgba(6,17,30,.95) 0%, rgba(6,17,30,.88) 42%, rgba(8,26,44,.74) 100%),
+    url('catalog-factory-variety-2026.webp') center/cover no-repeat;
+}
+.dcat-hero-v51 .dcat-hero-inner{display:grid;grid-template-columns:minmax(0,780px);gap:28px;min-height:540px;align-content:center}
+.dcat-hero-v51 h1{max-width:12ch;margin:14px 0 18px}
+.dcat-hero-v51 p{max-width:760px;font-size:1.08rem;color:rgba(255,255,255,.86)}
+.dcat-hero-badges{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0;padding:0;list-style:none}
+.dcat-hero-badges li{padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(10px)}
+.dcat-hero-badges b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#F2C572;margin-bottom:4px}
+.dcat-hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.dcat-hero-note{margin-top:20px;font-size:.95rem;color:rgba(255,255,255,.72)}
+.dcat-section-intro{display:grid;gap:12px;margin-bottom:28px}
+.dcat-inline-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.dcat-inline-pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:9px 14px;background:#eef3fb;color:#12365f;font-weight:700;font-size:.92rem}
+.dcat-inline-pill strong{color:#0b2d6b}
+.dcat-category-tag{display:inline-flex;align-items:center;margin-top:10px;padding:6px 10px;border-radius:999px;background:rgba(242,197,114,.17);color:#ffdca0;font-size:.82rem;font-weight:700;letter-spacing:.02em}
+.dcat-list-intro{display:grid;gap:12px;margin-bottom:24px}
+.dcat-list-intro p{max-width:820px}
+.dcat-product-facts{display:grid;gap:10px;margin:14px 0 0}
+.dcat-fact{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:14px;background:#f5f7fb;color:#19324f;font-size:.92rem;line-height:1.45}
+.dcat-fact svg{flex:0 0 16px;margin-top:2px;color:#0b2d6b}
+.dcat-fact strong{display:block;font-size:.77rem;letter-spacing:.06em;text-transform:uppercase;color:#6b7b90;margin-bottom:2px}
+.dcat-product-actions .dpc-request{min-width:170px}
+.dcat-help .dcat-help-inner{align-items:center}
+.dcat-help-copy p{max-width:780px}
+.dcat-help-points{display:grid;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.dcat-help-points li{position:relative;padding-left:20px;color:#dce6f3}
+.dcat-help-points li:before{content:'•';position:absolute;left:0;color:#F2C572}
+.dcat-help-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.dcat-help .btn.btn-ghost{border-color:rgba(255,255,255,.28);color:#fff}
+@media (max-width: 900px){
+  .dcat-hero-v51{padding-top:28px}
+  .dcat-hero-v51 .dcat-hero-inner{min-height:auto}
+  .dcat-hero-badges li{width:100%}
+}

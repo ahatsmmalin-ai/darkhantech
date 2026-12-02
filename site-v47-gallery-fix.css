@@ -1,0 +1,29 @@
+/* V47: remove stretched empty space below photos in factory galleries. */
+.dh40-photo-grid{align-items:start}
+.dh40-photo-grid figure{min-width:0;align-self:start}
+.dh40-photo-grid figure:not(.dh40-main-photo) .dh41-photo-open{
+  display:block;flex:0 0 auto;height:auto;min-height:0;
+}
+.dh40-photo-grid figure:not(.dh40-main-photo) .dh41-photo-open img{
+  display:block;width:100%;height:205px;object-fit:cover;
+}
+/* On desktop the featured card can fill two rows; regular cards stay compact. */
+@media (min-width:901px){
+ .dh40-photo-grid .dh40-main-photo{align-self:stretch}
+ .dh40-photo-grid .dh40-main-photo .dh41-photo-open{flex:1 1 auto;min-height:0;height:auto}
+ .dh40-photo-grid .dh40-main-photo .dh41-photo-open img{width:100%;height:100%;min-height:340px;object-fit:cover}
+}
+/* On tablets and phones the featured card occupies a normal row, never stretches. */
+@media (max-width:900px){
+ .dh40-photo-grid .dh40-main-photo{align-self:start;grid-row:auto}
+ .dh40-photo-grid .dh40-main-photo .dh41-photo-open{flex:0 0 auto;height:auto;min-height:0}
+ .dh40-photo-grid .dh40-main-photo .dh41-photo-open img{height:350px;min-height:0}
+ .dh40-photo-grid figure:not(.dh40-main-photo) .dh41-photo-open img{height:210px}
+}
+@media (max-width:600px){
+ .dh40-photo-grid .dh40-main-photo .dh41-photo-open img{height:280px;min-height:0}
+ .dh40-photo-grid figure:not(.dh40-main-photo) .dh41-photo-open img{height:150px}
+}
+@media (max-width:520px){
+ .dh40-photo-grid .dh40-main-photo .dh41-photo-open img{height:270px;min-height:0}
+}

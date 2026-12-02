@@ -1,0 +1,64 @@
+
+/* DARKHANTECH · V55 · Catalog redesign aligned with the supplied reference */
+body[data-page="Каталог"]{background:#f1f5fb;color:#15335e}
+.v55-hero{padding:42px 0 32px;background:#f2f6fb}
+.v55-hero-panel{display:grid;grid-template-columns:1.04fr .96fr;min-height:440px;background:#112f63;border-radius:26px;overflow:hidden;color:#fff;box-shadow:0 12px 32px #123b6722}
+.v55-hero-copy{padding:clamp(28px,4.2vw,68px);align-self:center;z-index:1;position:relative}
+.v55-eyebrow,.v55-overline{font-size:12px;letter-spacing:.11em;font-weight:800;text-transform:uppercase;color:#19a6e5}
+.v55-hero h1{font-family:Montserrat,Inter,sans-serif;font-size:clamp(32px,3.8vw,60px);letter-spacing:-.038em;line-height:1.11;color:#fff;margin:16px 0 18px;font-weight:800;max-width:680px}
+.v55-hero p{font-size:clamp(15px,1.14vw,18px);line-height:1.58;color:#ecf2fb;max-width:540px;margin:12px 0}
+.v55-hero .v55-hero-special{color:#2ab4ee;font-weight:800;font-size:clamp(15px,1.4vw,20px);line-height:1.5}
+.v55-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.v55-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none!important;border-radius:12px;padding:14px 20px;min-height:48px;font-weight:800;font-size:14px;cursor:pointer;line-height:1.2;font-family:inherit;transition:background .15s,transform .15s}
+.v55-button:hover{transform:translateY(-2px)}
+.v55-button-primary{background:#079fe9;border:1px solid #079fe9;color:#fff!important}
+.v55-button-outline{background:#ffffff0b;border:1px solid #ffffff73;color:#fff}
+.v55-hero-visual{position:relative;min-height:380px;background:#092041;overflow:hidden}
+.v55-hero-visual::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#112f63dd,transparent 33%)}
+.v55-hero-visual img{height:100%;width:100%;display:block;object-fit:cover;object-position:center}
+.v55-hero-visual>span{position:absolute;z-index:2;left:28px;bottom:22px;font-size:12px;font-weight:800;letter-spacing:.04em;color:#fff;background:#102d5bdc;border:1px solid #ffffff50;border-radius:99px;padding:10px 14px}
+.v55-directions{background:#f2f6fb;padding:35px 0 76px}
+.v55-section-head{max-width:770px;margin-bottom:26px}
+.v55-section-head h2,.v55-products-heading h2{color:#102d5b;font-family:Montserrat,Inter,sans-serif;font-size:clamp(26px,3vw,42px);line-height:1.17;letter-spacing:-.03em;margin:10px 0}
+.v55-section-head p,.v55-products-heading p{max-width:750px;color:#526682;line-height:1.65;font-size:15px;margin:9px 0}
+.v55-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.v55-category{min-width:0;background:#fff;border:1px solid #dfe8f3;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none!important;box-shadow:0 5px 16px #0e345415;transition:transform .2s,box-shadow .2s}
+.v55-category:hover{transform:translateY(-3px);box-shadow:0 14px 28px #0e345426}
+.v55-category-featured{grid-column:span 4;display:grid;grid-template-columns:1.18fr 1fr;min-height:285px}
+.v55-cat-photo{aspect-ratio:1.6;overflow:hidden;background:#e8eef5}
+.v55-category-featured .v55-cat-photo{aspect-ratio:auto;min-height:280px}
+.v55-cat-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.v55-cat-body{padding:18px;display:flex;flex-direction:column;flex:1;gap:8px}
+.v55-category-featured .v55-cat-body{justify-content:center;padding:35px 40px}
+.v55-cat-kicker{font-size:11px;font-weight:800;letter-spacing:.11em;color:#009ce0}
+.v55-category h3{font-size:clamp(16px,1.3vw,20px);font-family:Montserrat,Inter,sans-serif;font-weight:800;line-height:1.3;color:#123365;margin:0;overflow-wrap:break-word}
+.v55-category-featured h3{font-size:clamp(23px,2.1vw,36px)}
+.v55-category p{font-size:13px;line-height:1.6;color:#53657b;margin:0;flex:1}
+.v55-category-featured p{font-size:15px}
+.v55-cat-link{margin-top:7px;color:#087cbe;font-size:13px;font-weight:800}
+.v55-categories-note{margin-top:24px;color:#405878;font-size:15px}
+.v55-categories-note button{border:0;background:transparent;color:#0079bc;text-decoration:underline;cursor:pointer;font-weight:800;font:inherit}
+.v55-products-heading{display:flex;gap:22px;align-items:end;justify-content:space-between;margin-bottom:26px}
+.v55-video-more{font-size:14px;font-weight:800;color:#087bba;white-space:nowrap}
+body[data-page="Каталог"] .dcat-list-section{background:#f9fbfe}
+body[data-page="Каталог"] .dpc-premium-card{border-color:#dbe5f1}
+body[data-page="Каталог"] .dpc-premium-card .dcat-product-actions{display:flex;flex-direction:column;gap:8px}
+body[data-page="Каталог"] .dpc-premium-card .dcat-product-actions .dpc-request{order:-1;background:#13336b!important;color:#fff!important;border-color:#13336b!important;min-height:48px;width:100%;font-size:14px}
+body[data-page="Каталог"] .dpc-premium-card .dcat-product-actions .dpc-more{width:100%;min-height:44px;background:white;color:#13336b;border:1px solid #d6dfeb;font-size:13px}
+body[data-page="Каталог"] .dcat-fact{background:#f2f6fb;color:#19385c;border-radius:10px;padding:9px 10px;font-size:13px}
+body[data-page="Каталог"] .dcat-fact strong{font-size:10px;letter-spacing:.04em;color:#536a84}
+body[data-page="Каталог"] .dcat-fact svg{color:#169cdd}
+body[data-page="Каталог"] .dpc-card-visual .dcat-product-media img{object-fit:contain!important;background:#fff}
+body[data-page="Каталог"] .dpc-premium-card .dcat-product-title{color:#123365}
+body[data-page="Каталог"] .dcat-quick .dcat-product-facts{margin-bottom:20px}
+.v55-final-cta{padding:65px 0 82px;background:#f2f6fb}
+.v55-final-panel{background:#112f63;color:#fff;display:grid;grid-template-columns:1.6fr .7fr;gap:44px;padding:clamp(28px,5vw,70px);border-radius:24px}
+.v55-final-panel h2{font-size:clamp(29px,3.2vw,49px);line-height:1.12;letter-spacing:-.04em;margin:12px 0 20px;color:#fff;font-family:Montserrat,Inter,sans-serif}
+.v55-final-panel p{font-size:clamp(15px,1.22vw,19px);color:#e1eaf7;line-height:1.7;max-width:780px}
+.v55-final-button{background:#079fe9;color:#fff;border:0;margin-top:22px;font-size:17px;padding:18px 28px;min-width:270px}
+.v55-final-side{align-self:center;background:#ffffff0c;border:1px solid #ffffff35;border-radius:18px;padding:24px;color:#fff;display:grid;gap:17px}
+.v55-final-side>span{font-size:11px;font-weight:800;letter-spacing:.12em;color:#54c6fc}
+.v55-final-side div{font-size:14px;font-weight:600;line-height:1.5;border-top:1px solid #ffffff20;padding-top:12px}
+@media (max-width:1050px){.v55-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v55-category-featured{grid-column:span 2}.v55-hero-panel{grid-template-columns:1fr .85fr}.v55-hero-visual{min-height:400px}.v55-products-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:680px){.v55-hero{padding:0 0 20px}.v55-hero .shell{padding-inline:0}.v55-hero-panel{border-radius:0 0 20px 20px;grid-template-columns:1fr;min-height:0}.v55-hero-copy{padding:30px 24px 24px}.v55-hero h1{font-size:clamp(28px,7vw,39px);line-height:1.14;margin:12px 0 17px}.v55-hero-visual{height:190px;min-height:190px}.v55-hero-visual::before{display:none}.v55-hero-visual>span{bottom:12px;left:12px}.v55-hero-actions>*{flex:1}.v55-directions{padding:28px 0 45px}.v55-category-grid{gap:12px}.v55-category-featured{grid-column:span 2;display:flex;min-height:0}.v55-category-featured .v55-cat-photo{aspect-ratio:1.65;min-height:0}.v55-category-featured .v55-cat-body{padding:18px}.v55-category-featured h3{font-size:23px}.v55-category{border-radius:16px}.v55-category:not(.v55-category-featured) .v55-cat-photo{aspect-ratio:1.25}.v55-category:not(.v55-category-featured) .v55-cat-body{padding:10px 11px}.v55-category:not(.v55-category-featured) h3{font-size:15px}.v55-category:not(.v55-category-featured) p{font-size:11px}.v55-category:not(.v55-category-featured) .v55-cat-link{font-size:11px}.v55-final-cta{padding:24px 0 50px}.v55-final-panel{display:block;padding:28px 22px;border-radius:18px}.v55-final-side{margin-top:24px}.v55-final-button{width:100%;min-width:0}.v55-video-more{white-space:normal}.v55-category-featured .v55-cat-photo img{object-fit:cover}}
+@media(max-width:380px){.v55-category:not(.v55-category-featured) h3{font-size:13px}.v55-category:not(.v55-category-featured) p{display:none}.v55-category:not(.v55-category-featured) .v55-cat-link{font-size:10px}.v55-hero-actions{flex-direction:column}}

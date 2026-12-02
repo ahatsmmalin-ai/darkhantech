@@ -1,0 +1,37 @@
+/* DARKHANTECH V60 — catalog closing CTA. Scoped to catalog only. */
+body[data-page="Каталог"] .v60-final-cta{padding:42px 0 74px;background:#f2f6fb}
+body[data-page="Каталог"] .v60-final-panel{
+  position:relative;isolation:isolate;overflow:hidden;min-height:440px;
+  display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,.82fr);
+  gap:clamp(28px,4.1vw,80px);align-items:center;
+  padding:clamp(34px,5vw,76px);border-radius:28px;
+  background:#05274f;color:#fff;
+  box-shadow:0 20px 50px rgba(8,41,83,.12);
+}
+body[data-page="Каталог"] .v60-final-panel::before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background-image:linear-gradient(90deg,rgba(3,31,67,.98) 0%,rgba(4,38,77,.92) 39%,rgba(5,45,91,.76) 67%,rgba(3,32,70,.90) 100%),url("catalog-factory-variety-2026.webp");
+  background-position:center,center 45%;background-size:cover;
+}
+body[data-page="Каталог"] .v60-final-panel::after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:75%;height:240px;bottom:-195px;right:9%;border:1px solid rgba(30,170,248,.4);
+  border-radius:50%;box-shadow:0 0 0 65px rgba(12,144,224,.055),0 0 0 130px rgba(11,137,219,.025);
+  transform:rotate(-13deg)
+}
+body[data-page="Каталог"] .v60-final-copy{position:relative;min-width:0}
+body[data-page="Каталог"] .v60-final-kicker{display:flex;align-items:center;gap:12px;color:#36c1fa;font-weight:800;font-size:12px;letter-spacing:.11em}
+body[data-page="Каталог"] .v60-kicker-line{display:inline-block;width:38px;height:3px;background:#06aff2;border-radius:4px;flex-shrink:0}
+body[data-page="Каталог"] .v60-final-copy h2{color:#fff!important;font-size:clamp(32px,3.2vw,52px)!important;letter-spacing:-.04em;line-height:1.13;margin:22px 0 24px;font-weight:800;text-wrap:balance;max-width:760px;text-shadow:0 2px 6px rgba(0,0,0,.14)}
+body[data-page="Каталог"] .v60-final-copy p{color:#eaf3ff!important;font-size:clamp(16px,1.25vw,19px);line-height:1.65;max-width:800px;margin:0 0 36px}
+body[data-page="Каталог"] .v60-final-button{background:#06a8ee;color:#fff;border:0;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-width:0;padding:19px 31px;border-radius:12px;box-shadow:0 7px 22px rgba(4,102,182,.24);font-size:17px;font-weight:800;cursor:pointer;transition:background .2s,transform .2s}
+body[data-page="Каталог"] .v60-final-button:hover{background:#078bd0;transform:translateY(-2px)}
+body[data-page="Каталог"] .v60-final-button:focus-visible{outline:3px solid white;outline-offset:3px}
+body[data-page="Каталог"] .v60-final-side{align-self:center;gap:0;min-width:0;border:1px solid rgba(160,214,255,.35);background:rgba(22,69,117,.75);backdrop-filter:blur(8px);border-radius:22px;padding:26px 30px;box-shadow:0 10px 24px rgba(0,18,40,.12)}
+body[data-page="Каталог"] .v60-final-side h3{margin:0 0 18px;font-size:clamp(21px,1.8vw,28px);line-height:1.2;color:#fff!important;font-weight:800}
+body[data-page="Каталог"] .v60-final-side .v60-final-feature{border:0;border-top:1px solid rgba(198,223,246,.22);padding:13px 0;display:flex;align-items:center;gap:13px;font-size:14px;color:#fff;line-height:1.35;font-weight:650}
+body[data-page="Каталог"] .v60-final-side .v60-final-feature:last-child{padding-bottom:0}
+body[data-page="Каталог"] .v60-final-icon{display:inline-flex;flex:0 0 39px;width:39px;height:39px;align-items:center;justify-content:center;color:#31c4ff;background:rgba(54,151,226,.17);border-radius:11px;font-size:21px}
+@media (max-width:1080px){body[data-page="Каталог"] .v60-final-panel{grid-template-columns:1.2fr 0.9fr;gap:22px;padding:32px}body[data-page="Каталог"] .v60-final-side{padding:22px}body[data-page="Каталог"] .v60-final-copy h2{font-size:36px!important}}
+@media (max-width:760px){body[data-page="Каталог"] .v60-final-cta{padding:24px 0 42px}body[data-page="Каталог"] .v60-final-panel{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:24px;padding:30px 24px;border-radius:20px}body[data-page="Каталог"] .v60-final-panel::before{background-image:linear-gradient(180deg,rgba(3,31,67,.94) 0%,rgba(4,38,77,.93) 100%),url("catalog-factory-variety-2026.webp");background-position:center}body[data-page="Каталог"] .v60-final-copy h2{font-size:clamp(28px,6.6vw,39px)!important;margin:20px 0}body[data-page="Каталог"] .v60-final-copy p{font-size:15px;line-height:1.65;margin-bottom:24px}body[data-page="Каталог"] .v60-final-button{width:100%;padding:17px 18px;font-size:16px}body[data-page="Каталог"] .v60-final-side{margin:0;padding:22px;border-radius:17px}body[data-page="Каталог"] .v60-final-side h3{font-size:21px}}
+@media (prefers-reduced-motion: reduce){body[data-page="Каталог"] .v60-final-button{transition:none}}

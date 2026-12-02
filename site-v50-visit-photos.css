@@ -1,0 +1,17 @@
+/* DARKHANTECH V50 – real factory visit photography */
+.dh50-travel{padding:clamp(54px,7vw,100px) 0;background:#f2f7fc}
+.dh50-travel-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.dh50-travel-heading h2{color:#102f64;font-size:clamp(28px,3.8vw,48px);line-height:1.13;letter-spacing:-.03em;margin:10px 0 14px}
+.dh50-travel-heading p{color:#52657e;max-width:660px;font-size:clamp(15px,1.35vw,18px);line-height:1.6;margin:0}
+.dh50-travel-more{font-weight:750;color:#0963a9;white-space:nowrap;line-height:1.5;text-decoration:none}
+.dh50-travel-more:hover{text-decoration:underline}
+.dh50-travel-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,195px);gap:14px}
+.dh50-photo{position:relative;display:block;min-width:0;min-height:0;overflow:hidden;border-radius:16px;background:#d7e5f0;color:#fff;text-decoration:none}
+.dh50-photo--lead{grid-column:span 2;grid-row:span 2}
+.dh50-photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.dh50-photo:hover img{transform:scale(1.045)}
+.dh50-photo:after{content:'';position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,18,37,.74));pointer-events:none}
+.dh50-photo span{position:absolute;bottom:15px;left:16px;right:12px;z-index:1;font-size:14px;line-height:1.4;font-weight:750}
+.dh50-photo--lead span{font-size:18px;bottom:20px;left:20px}
+@media(max-width:850px){.dh50-travel-heading{display:block}.dh50-travel-more{display:inline-block;margin-top:16px}.dh50-travel-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.dh50-photo,.dh50-photo--lead{grid-column:auto;grid-row:auto;aspect-ratio:4/3}.dh50-photo--lead{grid-column:span 2;aspect-ratio:16/9}}
+@media(max-width:460px){.dh50-travel-gallery{gap:9px}.dh50-photo{border-radius:11px}.dh50-photo span{left:10px;bottom:10px;right:7px;font-size:11px}.dh50-photo--lead span{font-size:14px;left:13px;bottom:13px}}
